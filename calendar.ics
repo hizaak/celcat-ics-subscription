@@ -360,9 +360,9 @@ DTSTART;TZID=Europe/Paris:20261116T110000
 DTEND;TZID=Europe/Paris:20261116T122000
 SUMMARY:Software verification - Cours/TD
 LOCATION:Bâtiment A28
-DESCRIPTION:4TIN918U Software verification\nTALBOT Jean-Marc\, CREMI - B
- ât. A28 Salle 205\nBâtiment A28\nSemaines 38-43\,45-50\n4TCY901S\nAjout
-  CSI
+DESCRIPTION:4TIN918U Software verification\nSUTRE Gregoire\, CREMI - Bât
+ . A28 Salle 205\nBâtiment A28\nSemaines 38-43\,45-50\n4TCY901S\nAjout CS
+ I
 END:VEVENT
 BEGIN:VEVENT
 UID:5b1956bd1e43b5d513f5d61288ab9ef62b1f4da7@celcat.u-bordeaux.fr
@@ -371,9 +371,9 @@ DTSTART;TZID=Europe/Paris:20261123T110000
 DTEND;TZID=Europe/Paris:20261123T122000
 SUMMARY:Software verification - Cours/TD
 LOCATION:Bâtiment A28
-DESCRIPTION:4TIN918U Software verification\nTALBOT Jean-Marc\, CREMI - B
- ât. A28 Salle 205\nBâtiment A28\nSemaines 38-43\,45-50\n4TCY901S\nAjout
-  CSI
+DESCRIPTION:4TIN918U Software verification\nSUTRE Gregoire\, CREMI - Bât
+ . A28 Salle 205\nBâtiment A28\nSemaines 38-43\,45-50\n4TCY901S\nAjout CS
+ I
 END:VEVENT
 BEGIN:VEVENT
 UID:d944262b57c7e1114d490f47ef274dbe28837204@celcat.u-bordeaux.fr
