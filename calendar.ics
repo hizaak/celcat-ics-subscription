@@ -518,127 +518,6 @@ DESCRIPTION:4TIN901U Lecture d'articles et documentation scientifique\nSe
  BRI
 END:VEVENT
 BEGIN:VEVENT
-UID:cc64d565f07e9a9ca956c79574bd66d993b94498@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20260914T140000
-DTEND;TZID=Europe/Paris:20260914T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A21 / Salle 406
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA21 / Salle 406\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 Gé
- nie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:9c4747947917f7f76c2a8fe9ca18a3b430aad916@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20260921T140000
-DTEND;TZID=Europe/Paris:20260921T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A21 / Salle 151
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA21 / Salle 151\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 Gé
- nie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:4038e4573e3304e1477bbae87f9e6e825f6f4789@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20260928T140000
-DTEND;TZID=Europe/Paris:20260928T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A21 / Salle 161
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA21 / Salle 161\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 Gé
- nie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:072a89f87d8ceb69e5cb448ce3d809d7a541920b@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261005T140000
-DTEND;TZID=Europe/Paris:20261005T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:Bâtiment B18
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nBâtiment B18\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 Géni
- e Logiciel\nB18N/Amphithéâtre
-END:VEVENT
-BEGIN:VEVENT
-UID:709a55de7a46578dfed224a3919708e325d846fa@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261012T140000
-DTEND;TZID=Europe/Paris:20261012T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A21 / Salle 152
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 
- Génie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:55bf7bb03d9baa65c02e5937eae3b28cf262691d@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261019T140000
-DTEND;TZID=Europe/Paris:20261019T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A21 / Salle 152
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 
- Génie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:fee57bc865ca0fbd63da8e5f10ed54e7bcf690aa@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261102T140000
-DTEND;TZID=Europe/Paris:20261102T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A21 / Salle 156
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA21 / Salle 156\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 
- Génie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:98c3b3d90edf10dd0ebc59ba87a1c4c81e310104@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261109T140000
-DTEND;TZID=Europe/Paris:20261109T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:Bâtiment A9
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nBâtiment A9\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 Gé
- nie Logiciel\nA9.b / Salle 004
-END:VEVENT
-BEGIN:VEVENT
-UID:8c318e53398a7dc40e34db46cfd98400cdc9fc62@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261116T140000
-DTEND;TZID=Europe/Paris:20261116T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A22 / Salle 119
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA22 / Salle 119\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 
- Génie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:d9d268bf831e7a2a2d7575c4ebf1b4b424a75aa4@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261130T140000
-DTEND;TZID=Europe/Paris:20261130T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:Bâtiment A28
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nCHAUMETTE Serge\,
-  CREMI - Bât. A28 Salle 104\, GL Option\nBâtiment A28\nSemaines 38-43\,
- 45-47\,49-50\n4TGL904S M2 Génie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:e481f1aaabbe7f3f11a7ffc01edb436b1ae7935c@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261207T140000
-DTEND;TZID=Europe/Paris:20261207T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:A29 / Salle 104
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA29 / Salle 104\nSemaines 38-43\,45-47\,49-50\n4TGL904S M2 Gé
- nie Logiciel
-END:VEVENT
-BEGIN:VEVENT
 UID:ae2c3be03636f5e0018affdd27c1b62bc8403f6d@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20260915T101500
@@ -1136,6 +1015,116 @@ DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
   Logiciel
 END:VEVENT
 BEGIN:VEVENT
+UID:84397f4e5a646d7ad1f728e1f0a1410d578a2c12@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20260914T140000
+DTEND;TZID=Europe/Paris:20260914T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A21 / Salle 406
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
+ GL Option\nA21 / Salle 406\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
+ nie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:3e7ea241d1eb6d94705001384208f76ebd558415@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20260921T140000
+DTEND;TZID=Europe/Paris:20260921T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A21 / Salle 151
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
+ GL Option\nA21 / Salle 151\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
+ nie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:7d982378a7f254487c0c447f0ea06a758247380b@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20260928T140000
+DTEND;TZID=Europe/Paris:20260928T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A21 / Salle 161
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
+ GL Option\nA21 / Salle 161\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
+ nie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:f847c3b80deb0bdf636cb52920de9f5d21c97a45@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261005T140000
+DTEND;TZID=Europe/Paris:20261005T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:Bâtiment B18
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
+ GL Option\nBâtiment B18\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Géni
+ e Logiciel\nB18N/Amphithéâtre
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2b1ae20b6286c068ce7fdf4bea5ee09876a5cd@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261012T140000
+DTEND;TZID=Europe/Paris:20261012T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A21 / Salle 152
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
+ \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 
+ Génie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:ce905e6aa27ff3fe41f89b5f8527a7ec03011ac5@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261019T140000
+DTEND;TZID=Europe/Paris:20261019T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A21 / Salle 152
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
+ \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 
+ Génie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:56ab4d0f5aa9bd918b3ba4009295dc1e6b7b3ed6@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261102T140000
+DTEND;TZID=Europe/Paris:20261102T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A21 / Salle 156
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
+ \, GL Option\nA21 / Salle 156\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 
+ Génie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:f87efdc5c376bd8654d52d64ed63bc5981727fef@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261109T140000
+DTEND;TZID=Europe/Paris:20261109T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:Bâtiment A9
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
+ \, GL Option\nBâtiment A9\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
+ nie Logiciel\nA9.b / Salle 004
+END:VEVENT
+BEGIN:VEVENT
+UID:317eb416fd03ad7c18ff2839f0c84fed862a9f80@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261130T140000
+DTEND;TZID=Europe/Paris:20261130T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:Bâtiment A28
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nCHAUMETTE Serge\,
+  CREMI - Bât. A28 Salle 104\, GL Option\nBâtiment A28\nSemaines 38-43\,
+ 45-46\,49-50\n4TGL904S M2 Génie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:49a67f8adb4ca027a6fff44603a3eddc6cc17535@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261207T140000
+DTEND;TZID=Europe/Paris:20261207T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A29 / Salle 104
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
+ GL Option\nA29 / Salle 104\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
+ nie Logiciel
+END:VEVENT
+BEGIN:VEVENT
 UID:3b4d13fbf2c122a35fe7f706fff993772fd09103@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261119T080000
@@ -1333,6 +1322,16 @@ SUMMARY:Game synthesis & control - Cours/TD
 LOCATION:A21 / Salle 161
 DESCRIPTION:4TIN919U Game synthesis & control\nLAGARDE Guillaume\, MUSCHO
  LL Anca\nA21 / Salle 161\nSemaines 51
+END:VEVENT
+BEGIN:VEVENT
+UID:27585c60b9bbfa3bd598e789ae74b9270e39186f@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261116T140000
+DTEND;TZID=Europe/Paris:20261116T160000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:A22 / Salle 119
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
+ \, GL Option\nA22 / Salle 119\nSemaines 47\n4TGL904S M2 Génie Logiciel
 END:VEVENT
 BEGIN:VEVENT
 UID:661490c6e7658b66a7248dbf8fca28c113aab5e9@celcat.u-bordeaux.fr
