@@ -1015,114 +1015,103 @@ DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
   Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:84397f4e5a646d7ad1f728e1f0a1410d578a2c12@celcat.u-bordeaux.fr
+UID:11f22c0bbdfcdf97c269a3564ba6e03bb70c1ac2@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20260914T140000
 DTEND;TZID=Europe/Paris:20260914T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A21 / Salle 406
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA21 / Salle 406\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
- nie Logiciel
+ GL Option\nA21 / Salle 406\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Génie
+  Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:3e7ea241d1eb6d94705001384208f76ebd558415@celcat.u-bordeaux.fr
+UID:f526655c6b97b515118a6287f6335dc08fae2599@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20260921T140000
 DTEND;TZID=Europe/Paris:20260921T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A21 / Salle 151
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA21 / Salle 151\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
- nie Logiciel
+ GL Option\nA21 / Salle 151\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Génie
+  Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:7d982378a7f254487c0c447f0ea06a758247380b@celcat.u-bordeaux.fr
+UID:64b0cadbb2bb000278e7ec81ecc289ead2a14233@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20260928T140000
 DTEND;TZID=Europe/Paris:20260928T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A21 / Salle 161
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA21 / Salle 161\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
- nie Logiciel
+ GL Option\nA21 / Salle 161\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Génie
+  Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:f847c3b80deb0bdf636cb52920de9f5d21c97a45@celcat.u-bordeaux.fr
+UID:4f808ea08f436434b95fb5bb40cffa397f287f04@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261005T140000
 DTEND;TZID=Europe/Paris:20261005T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:Bâtiment B18
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nBâtiment B18\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Géni
- e Logiciel\nB18N/Amphithéâtre
+ GL Option\nBâtiment B18\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Génie L
+ ogiciel\nB18N/Amphithéâtre
 END:VEVENT
 BEGIN:VEVENT
-UID:9f2b1ae20b6286c068ce7fdf4bea5ee09876a5cd@celcat.u-bordeaux.fr
+UID:fda78d70dab9dcdbb20c1c0210bf900546dde49b@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261012T140000
 DTEND;TZID=Europe/Paris:20261012T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A21 / Salle 152
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 
- Génie Logiciel
+ \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Gé
+ nie Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:ce905e6aa27ff3fe41f89b5f8527a7ec03011ac5@celcat.u-bordeaux.fr
+UID:c4492d8a217176fd53e07c7b23ad7ab21d80b5cc@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261019T140000
 DTEND;TZID=Europe/Paris:20261019T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A21 / Salle 152
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 
- Génie Logiciel
+ \, GL Option\nA21 / Salle 152\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Gé
+ nie Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:56ab4d0f5aa9bd918b3ba4009295dc1e6b7b3ed6@celcat.u-bordeaux.fr
+UID:ae393a0412cad91dc665f25d621e591a576fd57a@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261102T140000
 DTEND;TZID=Europe/Paris:20261102T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A21 / Salle 156
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nA21 / Salle 156\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 
- Génie Logiciel
+ \, GL Option\nA21 / Salle 156\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Gé
+ nie Logiciel
 END:VEVENT
 BEGIN:VEVENT
-UID:f87efdc5c376bd8654d52d64ed63bc5981727fef@celcat.u-bordeaux.fr
+UID:4e45afe374bddcc9f4a81bdf7b308de62bc8616f@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261109T140000
 DTEND;TZID=Europe/Paris:20261109T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:Bâtiment A9
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
- \, GL Option\nBâtiment A9\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
- nie Logiciel\nA9.b / Salle 004
+ \, GL Option\nBâtiment A9\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Génie
+  Logiciel\nA9.b / Salle 004
 END:VEVENT
 BEGIN:VEVENT
-UID:317eb416fd03ad7c18ff2839f0c84fed862a9f80@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261130T140000
-DTEND;TZID=Europe/Paris:20261130T160000
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:Bâtiment A28
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nCHAUMETTE Serge\,
-  CREMI - Bât. A28 Salle 104\, GL Option\nBâtiment A28\nSemaines 38-43\,
- 45-46\,49-50\n4TGL904S M2 Génie Logiciel
-END:VEVENT
-BEGIN:VEVENT
-UID:49a67f8adb4ca027a6fff44603a3eddc6cc17535@celcat.u-bordeaux.fr
+UID:b124f7f25e4502f57e94ff7ff083819300d5879f@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
 DTSTART;TZID=Europe/Paris:20261207T140000
 DTEND;TZID=Europe/Paris:20261207T160000
 SUMMARY:Introduction to Quantum Computing - Cours/TD
 LOCATION:A29 / Salle 104
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nTANASA Nicolae\, 
- GL Option\nA29 / Salle 104\nSemaines 38-43\,45-46\,49-50\n4TGL904S M2 Gé
- nie Logiciel
+ GL Option\nA29 / Salle 104\nSemaines 38-43\,45-46\,50\n4TGL904S M2 Génie
+  Logiciel
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4d13fbf2c122a35fe7f706fff993772fd09103@celcat.u-bordeaux.fr
@@ -1136,17 +1125,6 @@ DESCRIPTION:4TAH501S\nNICOLAS Henri\nSemaines ------------------\n4TCI902
  PIC\n4TYE701S\n4TYE901S\n(1 more...)\nBâtiment A30 / LaBRI\nJournée Ent
  reprises UF Informatique\nL3 MIAGE\, M1 et M2 MIAGE : Journée banalisée
  \nM2 Informatique : Journée banalisée\nLPro ADSSILLH et...
-END:VEVENT
-BEGIN:VEVENT
-UID:ca6d7a29f8eea3ea040c80328b199bdec28f8a8d@celcat.u-bordeaux.fr
-DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261130T161500
-DTEND;TZID=Europe/Paris:20261130T181500
-SUMMARY:Introduction to Quantum Computing - Cours/TD
-LOCATION:Bâtiment A28
-DESCRIPTION:4TIN929U Introduction to Quantum Computing\nCHAUMETTE Serge\,
-  CREMI - Bât. A28 Salle 104\, GL Option\nBâtiment A28\nSemaines 49\n4TG
- L904S M2 Génie Logiciel
 END:VEVENT
 BEGIN:VEVENT
 UID:e13f0b3398e038a29579931b588ac9fd27a5a0e4@celcat.u-bordeaux.fr
@@ -1333,6 +1311,28 @@ LOCATION:Bâtiment A9
 DESCRIPTION:4TIN929U Introduction to Quantum Computing\nDARTOIS Stéphane
  \, GL Option\nBâtiment A9\nSemaines 48\n4TGL904S M2 Génie Logiciel\nA9.
  b / Salle 103
+END:VEVENT
+BEGIN:VEVENT
+UID:913caa69b8d751105e05dd21a0d7437731b2d8bb@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261208T080000
+DTEND;TZID=Europe/Paris:20261208T100000
+SUMMARY:Introduction to Quantum Computing - Cours/TD
+LOCATION:Bâtiment A28
+DESCRIPTION:4TIN929U Introduction to Quantum Computing\nCHAUMETTE Serge\,
+  CREMI - Bât. A28 Salle 104\, GL Option\nBâtiment A28\nSemaines 50\n4TG
+ L904S M2 Génie Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:a6762af1a7228726d95b2d8ccea8ae9e8eb547eb@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20270107T130000
+DTEND;TZID=Europe/Paris:20270107T150000
+SUMMARY:Applied algorithmics - Soutenance
+LOCATION:Bâtiment A28
+DESCRIPTION:4TIN915U Applied algorithmics\nGONTHIER Maxime\, CREMI - Bât
+ . A28 Salle 203\, GL Option\nBâtiment A28\nSemaines 1\n4TGL904S M2 Géni
+ e Logiciel
 END:VEVENT
 BEGIN:VEVENT
 UID:661490c6e7658b66a7248dbf8fca28c113aab5e9@celcat.u-bordeaux.fr
