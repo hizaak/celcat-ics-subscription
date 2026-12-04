@@ -1139,17 +1139,17 @@ DESCRIPTION:4TCI902S CISD\nA29 / Amphithéâtre D\nSemaines 41\nRéunion
   et le Son\n4TIV903S M2 IPCV\n4TSD901S ASPIC\nDelbruel Stéphane
 END:VEVENT
 BEGIN:VEVENT
-UID:60367bfb638adbf0acd152e8cee4400540a881f2@celcat.u-bordeaux.fr
+UID:9796dd2d405a8adc86ad9a9b7aac9f20ec210219@celcat.u-bordeaux.fr
 DTSTAMP:20200101T000000Z
-DTSTART;TZID=Europe/Paris:20261015T170000
-DTEND;TZID=Europe/Paris:20261015T190000
+DTSTART;TZID=Europe/Paris:20261216T170000
+DTEND;TZID=Europe/Paris:20261216T190000
 SUMMARY:Lecture d'articles et documentation scientifique - Cours
-LOCATION:Bâtiment A9
+LOCATION:A22 / Amphithéâtre Alfred WEGENER
 DESCRIPTION:4TIN901U Lecture d'articles et documentation scientifique\nDE
- SBARATS Pascal\nBâtiment A9\nSemaines 42\n4TIN925U NUMERICS I\n4TCI902S 
- CISD\n4TGL904S M2 Génie Logiciel\n4TIA901S M2 Intelligence artificielle\
- n4TIS904S M2 Informatique pour l'Image et le Son\n4TSD901S ASPIC\nA9.a / 
- Amphithéâtre 1
+ SBARATS Pascal\nA22 / Amphithéâtre Alfred WEGENER\nSemaines 51\n4TIN925
+ U NUMERICS I\n4TCI902S CISD\n4TGL904S M2 Génie Logiciel\n4TIA901S M2 Int
+ elligence artificielle\n4TIS904S M2 Informatique pour l'Image et le Son\n
+ 4TSD901S ASPIC
 END:VEVENT
 BEGIN:VEVENT
 UID:32cb9bd9a6382a92f531db7fd1623a949b999e1f@celcat.u-bordeaux.fr
