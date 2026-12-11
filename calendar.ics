@@ -793,7 +793,7 @@ SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A33 / Grand Amphithéâtre de Mathématiques
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
  nA33 / Grand Amphithéâtre de Mathématiques\nSemaines 38-42\,45-46\,48-
- 50\n4TGL904S M2 Génie Logiciel
+ 51\n4TGL904S M2 Génie Logiciel
 END:VEVENT
 BEGIN:VEVENT
 UID:474757e37ad4490f33ad14b89db68638fa29f6bd@celcat.u-bordeaux.fr
@@ -803,7 +803,7 @@ DTEND;TZID=Europe/Paris:20260924T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:Bâtiment A9
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nBâtiment A9\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie Logiciel\
+ nBâtiment A9\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie Logiciel\
  nA9.a / Amphithéâtre 2
 END:VEVENT
 BEGIN:VEVENT
@@ -814,7 +814,7 @@ DTEND;TZID=Europe/Paris:20261001T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:B5 / Amphithéâtre GABA
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nB5 / Amphithéâtre GABA\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Gén
+ nB5 / Amphithéâtre GABA\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Gén
  ie Logiciel
 END:VEVENT
 BEGIN:VEVENT
@@ -825,7 +825,7 @@ DTEND;TZID=Europe/Paris:20261008T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:Bâtiment A9
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nBâtiment A9\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie Logiciel\
+ nBâtiment A9\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie Logiciel\
  nA9.a / Amphithéâtre 3
 END:VEVENT
 BEGIN:VEVENT
@@ -837,7 +837,7 @@ SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A33 / Grand Amphithéâtre de Mathématiques
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
  nA33 / Grand Amphithéâtre de Mathématiques\nSemaines 38-42\,45-46\,48-
- 50\n4TGL904S M2 Génie Logiciel
+ 51\n4TGL904S M2 Génie Logiciel
 END:VEVENT
 BEGIN:VEVENT
 UID:6d106df8a06d57a03ba15bd39798b690e6f889f9@celcat.u-bordeaux.fr
@@ -847,7 +847,7 @@ DTEND;TZID=Europe/Paris:20261105T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A29 / Amphithéâtre F
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie
+ nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie
   Logiciel
 END:VEVENT
 BEGIN:VEVENT
@@ -858,7 +858,7 @@ DTEND;TZID=Europe/Paris:20261112T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A29 / Amphithéâtre F
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie
+ nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie
   Logiciel
 END:VEVENT
 BEGIN:VEVENT
@@ -869,7 +869,7 @@ DTEND;TZID=Europe/Paris:20261126T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A21 / Salle 302
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nA21 / Salle 302\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie Logici
+ nA21 / Salle 302\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie Logici
  el
 END:VEVENT
 BEGIN:VEVENT
@@ -880,7 +880,7 @@ DTEND;TZID=Europe/Paris:20261203T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A29 / Amphithéâtre F
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie
+ nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie
   Logiciel
 END:VEVENT
 BEGIN:VEVENT
@@ -891,8 +891,19 @@ DTEND;TZID=Europe/Paris:20261210T160000
 SUMMARY:Advanced graph theory - Cours/TD
 LOCATION:A29 / Amphithéâtre F
 DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
- nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-50\n4TGL904S M2 Génie
+ nA29 / Amphithéâtre F\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie
   Logiciel
+END:VEVENT
+BEGIN:VEVENT
+UID:f11e6a667b63b344562d3af9f0bbc987e520d910@celcat.u-bordeaux.fr
+DTSTAMP:20200101T000000Z
+DTSTART;TZID=Europe/Paris:20261217T140000
+DTEND;TZID=Europe/Paris:20261217T160000
+SUMMARY:Advanced graph theory - Cours/TD
+LOCATION:A29 / Salle 102
+DESCRIPTION:4TIN917U Advanced graph theory\nKARDOS Frantisek\, GL Option\
+ nA29 / Salle 102\nSemaines 38-42\,45-46\,48-51\n4TGL904S M2 Génie Logici
+ el
 END:VEVENT
 BEGIN:VEVENT
 UID:11f22c0bbdfcdf97c269a3564ba6e03bb70c1ac2@celcat.u-bordeaux.fr
